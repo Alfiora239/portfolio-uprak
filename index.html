@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="icon" type="image/png" href="bow.png">
+    <meta charset="UTF-8">
+    <title>Portofolio | Home</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            margin: 0;
+        }
+
+        header {
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-family: Times New Roman;
+        }
+
+        nav {
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .nav-btn {
+            display: inline-block;
+            background-color: #000000;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .nav-btn:hover {
+            background-color: white;
+            color: black;
+            transform: translateY(-2px);
+        }
+
+        .nav-btn.active {
+            background-color: white;
+            color: black;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .welcome-text {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .welcome-text h2 {
+            color: white;
+        }
+
+        .welcome-text p {
+            color: #cccccc;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: auto 1fr 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            backdrop-filter: blur(6px);
+        }
+
+        .tab-btn {
+            padding: 10px;
+            border: none;
+            border-radius: 12px;
+            background: transparent;
+            color: white;
+            cursor: pointer;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .tab-btn:hover {
+            background-color: white;
+            color: black;
+        }
+
+        .tab-btn.active {
+            background-color: white;
+            color: black;
+        }
+
+        .main-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 20px;
+            color: black;
+            min-height: 320px;
+            box-shadow: 0 8px 20px rgba(255, 255, 255, 0.08);
+        }
+
+        .tab-content {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transform: translateY(10px);
+            transition: all 0.4s ease;
+        }
+
+        .tab-content.active {
+            max-height: 500px;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .tab-content p {
+            color: #333333;
+            text-align: justify;
+        }
+
+        /* ✅ IMAGE AT BOTTOM */
+        .card-image {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .card-image img {
+            width: 100%;
+            border-radius: 10px;
+            opacity: 0.9;
+            transition: 0.3s;
+        }
+
+        .card-image img:hover {
+            opacity: 1;
+            transform: scale(1.01);
+        }
+
+        .right-side {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .photo-box img {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .photo-box img:hover {
+            transform: scale(1.05);
+        }
+
+        .music-section {
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .music-section h2 {
+            color: white;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        .music-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .music-scroll {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding: 10px 40px;
+        }
+
+        .music-scroll iframe {
+            min-width: 300px;
+            border-radius: 12px;
+            flex-shrink: 0;
+        }
+
+        .scroll-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: black;
+            color: white;
+            border: none;
+            padding: 10px 14px;
+            cursor: pointer;
+            border-radius: 50%;
+            opacity: 0.7;
+            z-index: 2;
+        }
+
+        .scroll-btn:hover {
+            opacity: 1;
+        }
+
+        .scroll-btn.left {
+            left: 0;
+        }
+
+        .scroll-btn.right {
+            right: 0;
+        }
+
+        .music-scroll::-webkit-scrollbar {
+            height: 6px;
+        }
+
+        .music-scroll::-webkit-scrollbar-thumb {
+            background: rgba(255,255,255,0.3);
+            border-radius: 10px;
+        }
+
+        footer {
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1> ˖ ࣪ ⊹ ALFIORA DASHALINA KALYANI SADONO ⊹ ࣪ ˖</h1>
+    <p>Hey, have you heard the rumor?</p>
+</header>
+
+<nav>
+    <a href="index.html" class="nav-btn active">Home</a>
+    <a href="profil.html" class="nav-btn">Profile</a>
+    <a href="video.html" class="nav-btn">Video</a>
+    <a href="project.html" class="nav-btn">Projects</a>
+</nav>
+
+<div class="container">
+
+    <div class="welcome-text">
+        <h2>✎ᝰ. Welcome to Alfiora's Boundary</h2>
+        <p>
+            There is a boundary that serves as a supporting medium for the Integrated
+            Practical Exam. They say the main content of the boundary is a learning 
+            video broadcast that contains an oral presentation of an 
+            argumentative text.
+        </p>
+    </div>
+
+    <div class="content-grid">
+
+        <div class="sidebar">
+            <button class="tab-btn active" onclick="openTab(0)">About</button>
+            <button class="tab-btn" onclick="openTab(1)">Objective</button>
+            <button class="tab-btn" onclick="openTab(2)">Topic</button>
+            <button class="tab-btn" onclick="openTab(3)">Expectations</button>
+            <button class="tab-btn" onclick="openTab(4)">Reflections</button>
+        </div>
+
+        <div class="main-card">
+
+            <div class="tab-content active">
+                <h2># ABOUT</h2>
+                <p>This boundary is a digital portfolio website containing the results of the Mystery's work and learning progress during the Integrated Practical Exam.</p>
+            </div>
+
+            <div class="tab-content">
+                <h2># OBJECTIVE</h2>
+                <p>This boundary was created to display the work she has made as well as train her skills in creating a simple website using HTML.</p>
+            </div>
+
+            <div class="tab-content">
+                <h2># TOPIC</h2>
+                <p>The topic of this argumentative text is how Internship Curriculum, specifically the subject Broadcasting, plays an impactful role in creating opportunities and expanding our knowledge as students.</p>
+            </div>
+
+            <div class="tab-content">
+                <h2># EXPECTATIONS</h2>
+                <p>The Mystery's expectations for this project is to be able to create a structured and aesthetically pleasing portfolio website that features my work, including her argumentation video adapted from her argumentative text.</p>
+            </div>
+
+            <div class="tab-content">
+                <h2># REFLECTIONS</h2>
+                <p>Through the Integrated Practical Exam, the Mystery can put into practice what she has learned at school. This increases the depth of her knowledge across all subjects.</p>
+            </div>
+
+            <!-- ✅ FIXED IMAGE -->
+            <div class="card-image">
+                <img src="https://i.pinimg.com/1200x/61/ab/ea/61abeae410b78be8021ce4113b573866.jpg">
+            </div>
+
+        </div>
+
+        <div class="right-side">
+            <div class="photo-box">
+                <a href="https://www.instagram.com/alfiora.s" target="_blank">
+                    <img src="https://i.pinimg.com/1200x/69/90/3c/69903c85d3e35ebca681fa893cfd0670.jpg">
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="music-section">
+        <h2>This rumor features...</h2>
+
+        <div class="music-wrapper">
+            <button class="scroll-btn left" onclick="scrollMusic(-1)">❮</button>
+
+            <div class="music-scroll" id="musicScroll">
+                <iframe src="https://open.spotify.com/embed/track/4XHijJfABTtUCW3Bp6KFvr" height="152"></iframe>
+                <iframe src="https://open.spotify.com/embed/track/5TTGoX70AFrTvuEtqHK37S" height="152"></iframe>
+                <iframe src="https://open.spotify.com/embed/track/5yYCrAuCka1kVSJiCHnurL" height="152"></iframe>
+                <iframe src="https://open.spotify.com/embed/track/18WFFUIsewmA8g31KAeo3e" height="152"></iframe>
+                <iframe src="https://open.spotify.com/embed/track/48BWWtyjFE2le9sIqJitoL" height="152"></iframe>
+                <iframe src="https://open.spotify.com/embed/track/7tICCrK3CcyRFKza7yrR0z" height="152"></iframe>
+            </div>
+
+            <button class="scroll-btn right" onclick="scrollMusic(1)">❯</button>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>Integrated Practical Exam | SMPIT Al Haraki | Alfiora Sadono @ 2026</p>
+</footer>
+
+<script>
+function openTab(index) {
+    const tabs = document.querySelectorAll(".tab-content");
+    const buttons = document.querySelectorAll(".tab-btn");
+
+    tabs.forEach(tab => tab.classList.remove("active"));
+    buttons.forEach(btn => btn.classList.remove("active"));
+
+    tabs[index].classList.add("active");
+    buttons[index].classList.add("active");
+}
+
+function scrollMusic(direction) {
+    const container = document.getElementById("musicScroll");
+    const scrollAmount = 320;
+
+    container.scrollBy({
+        left: direction * scrollAmount,
+        behavior: "smooth"
+    });
+}
+</script>
+
+</body>
+</html>

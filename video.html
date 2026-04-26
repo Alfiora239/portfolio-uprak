@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="icon" type="image/png" href="bow.png">
+    <meta charset="UTF-8">
+    <title>Portofolio | Video</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            margin: 0;
+        }
+
+        header {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-family: Times New Roman;
+        }
+
+        nav {
+            background-color: transparent;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        .nav-btn {
+            display: inline-block;
+            background-color: #000000;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            background-color: white;
+            color: #000000;
+            transform: translateY(-2px);
+        }
+
+        .nav-btn.active {
+            background-color: white;
+            color: #000000;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .left-panel {
+            position: sticky;
+            top: 20px;
+        }
+
+        .right-panel {
+            display: block;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #000000;
+        }
+
+        .card p {
+            text-align: justify;
+        }
+
+        /* VIDEO */
+        .video-box video {
+            width: 100%;
+            height: 450px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        /* TAB STYLE */
+        .tab-bar {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn2 {
+            padding: 10px 15px;
+            border-radius: 20px;
+            border: none;
+            background: #111;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .tab-btn2.active {
+            background: white;
+            color: black;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        /* IMAGE */
+        .bottom-image {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+        }
+
+        .bottom-image img {
+            width: 520px;  
+            max-width: 90%;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .bottom-image img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+            .video-box video {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1> ˖ ࣪ ⊹ ALFIORA DASHALINA KALYANI SADONO ⊹ ࣪ ˖</h1>
+    <p>Hey, have you heard the rumor?</p>
+</header>
+
+<nav>
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="profil.html" class="nav-btn">Profile</a>
+    <a href="video.html" class="nav-btn active">Video</a>
+    <a href="project.html" class="nav-btn">Projects</a>
+</nav>
+
+<div class="container">
+
+    <div class="layout">
+
+        <!-- LEFT -->
+        <div class="left-panel">
+            <div class="card video-box">
+                <h2># MOST RECENT BROADCAST . . .</h2>
+
+                <video controls>
+                    <source src="video.mov" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <!-- YOUTUBE LINK ADDED -->
+                <p style="text-align:center; margin-top:10px;">
+                    <a href="https://www.youtube.com/watch?v=zr1KH0zCKAo" target="_blank" 
+                       style="display:inline-block; background:black; color:white; padding:8px 15px; border-radius:20px; text-decoration:none; transition:0.3s;">
+                       ▶ Watch on YouTube
+                    </a>
+                </p>
+
+            </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="right-panel">
+            <div>
+
+                <div class="tab-bar">
+                    <button class="tab-btn2 active" onclick="openTab(0)">Argumentation</button>
+                    <button class="tab-btn2" onclick="openTab(1)">Topic</button>
+                    <button class="tab-btn2" onclick="openTab(2)">Reasons</button>
+                    <button class="tab-btn2" onclick="openTab(3)">Messages</button>
+                </div>
+
+                <div class="card">
+
+                    <div class="tab-content active">
+                        <h2># ARGUMENTATION</h2>
+                        <p>This broadcast discusses the dangers of misinformation in the digital era and how technology makes it easier to spread. Through an Internship Curriculum experience in broadcasting, it shows that creating content requires a complex process. From this, it concludes that young people need to think critically and be responsible in creating and filtering information to ensure its accuracy.</p>
+                    </div>
+
+                    <div class="tab-content">
+                        <h2># TOPIC</h2>
+                        <p>Misinformation in the digital era and how relevant Internship Curriculum is to solve that problem</p>
+                    </div>
+
+                    <div class="tab-content">
+                        <h2># REASONS</h2>
+                        <p>The Mystery chose this topic due to her concerns of AI and misinformation being spread digitally to cause conflict and confusion, and she wants to raise awareness on the topic.</p>
+                    </div>
+
+                    <div class="tab-content">
+                        <h2># MESSAGES & ASPIRATIONS</h2>
+                        <p>The Mystery wishes all the viewers to watch and remember the message carefully. She hopes after listening to this broadcast, viewers will be more careful with information they find online.</p>
+                    </div>
+
+                </div>
+
+                <div class="bottom-image">
+                    <img src="https://i.pinimg.com/736x/f2/1a/15/f21a1545bb9f911969f0d2e3495faf01.jpg">
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Integrated Practical Exam | SMPIT Al Haraki | Alfiora Sadono @ 2026</p>
+</footer>
+
+<script>
+function openTab(i) {
+    const contents = document.querySelectorAll(".tab-content");
+    const buttons = document.querySelectorAll(".tab-btn2");
+
+    contents.forEach(c => c.classList.remove("active"));
+    buttons.forEach(b => b.classList.remove("active"));
+
+    contents[i].classList.add("active");
+    buttons[i].classList.add("active");
+}
+</script>
+
+</body>
+</html>

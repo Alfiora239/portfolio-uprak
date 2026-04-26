@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="icon" type="image/png" href="bow.png">
+    <meta charset="UTF-8">
+    <title>Portofolio | Projects</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            margin: 0;
+        }
+
+        header {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-family: Times New Roman;
+        }
+
+        nav {
+            background-color: transparent;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        .nav-btn {
+            display: inline-block;
+            background-color: #000000;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            background-color: white;
+            color: #000000;
+            transform: translateY(-2px);
+        }
+
+        .nav-btn.active {
+            background-color: white;
+            color: #000000;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .section-desc {
+            text-align: center;
+            color: #cccccc;
+            margin-bottom: 30px;
+        }
+
+        /* NEW 3-COLUMN LAYOUT */
+        .layout {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        /* SIDE COLUMNS */
+        .column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* CARD STYLE */
+        .project-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .project-card a {
+            display: block;
+            padding: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            color: #000000;
+            text-align: center;
+        }
+
+        .project-card a:hover {
+            background-color: #000000;
+            color: white;
+        }
+
+        /* CENTER IMAGE */
+        .center-image {
+            display: flex;
+            justify-content: center;
+        }
+
+        .center-image img {
+            width: 600px;
+            max-width: 90%;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .center-image img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #000000;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+            .center-image {
+                order: -1; /* image moves to top on mobile */
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1> ˖ ࣪ ⊹ ALFIORA DASHALINA KALYANI SADONO ⊹ ࣪ ˖</h1>
+    <p>Hey, have you heard the rumor?</p>
+</header>
+
+<nav>
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="profil.html" class="nav-btn">Profile</a>
+    <a href="video.html" class="nav-btn">Video</a>
+    <a href="project.html" class="nav-btn active">Projects</a>
+</nav>
+
+<div class="container">
+
+    <h2 class="section-title">Projects</h2>
+    <p class="section-desc">
+        <i>
+        This page displays a collection of projects the Mystery herself created.
+        Click on a project title to view her work.
+        </i>
+    </p>
+
+    <div class="layout">
+
+        <!-- LEFT COLUMN -->
+        <div class="column">
+            <div class="project-card">
+                <img src="thumbnail.jpg" alt="Project 1">
+                <a href="https://www.youtube.com/watch?v=zr1KH0zCKAo/" target="_blank">
+                    ARGUMENTATION VIDEO
+                </a>
+            </div>
+
+            <div class="project-card">
+                <img src="portfolio.png" alt="Project 2">
+                <a href="https://link-proyek-2.com" target="_blank">
+                    PORTFOLIO WEBSITE
+                </a>
+            </div>
+        </div>
+
+        <!-- CENTER IMAGE -->
+        <div class="center-image">
+            <img src="https://i.pinimg.com/736x/fc/de/03/fcde03dd9adc13b1cbf114f56ebe29ab.jpg">
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="column">
+            <div class="project-card">
+                <img src="https://i.pinimg.com/1200x/66/79/61/667961103e7365cd58cf0ecfd66f747e.jpg" alt="Project 3">
+                <a href="https://scratch.mit.edu/projects/1265210671/fullscreen/" target="_blank">
+                    EDUCATIONAL GAME
+                </a>
+            </div>
+
+            <div class="project-card">
+                <img src="nike.png" alt="Project 4">
+                <a href="https://www.instagram.com/reel/DUFjMfxk_2D/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank">
+                    NIKE AD
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>Integrated Practical Exam | SMPIT Al Haraki | Alfiora Sadono @ 2026</p>
+</footer>
+
+</body>
+</html>
